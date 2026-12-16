@@ -689,3 +689,4 @@
 {"ts": "2026-12-12T21:14:12.678992+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 13, "skipped_no_company": 37, "errors": 1}
 {"ts": "2026-12-13T20:35:39.259409+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 13, "skipped_no_company": 37, "errors": 1}
 {"ts": "2026-12-14T23:52:41.391744+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 13, "skipped_no_company": 37, "errors": 1}
+{"ts": "2026-12-16T01:43:28.162229+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 12, "skipped_no_company": 38, "errors": 1}
