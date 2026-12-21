@@ -704,3 +704,4 @@
 {"ts": "2026-12-20T16:30:16.177080+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 12, "skipped_no_company": 38, "errors": 1}
 {"ts": "2026-12-20T20:54:27.215073+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 12, "skipped_no_company": 38, "errors": 1}
 {"ts": "2026-12-21T13:47:36.572335+00:00", "feeds_fetched": 3, "new_items": 0, "skipped_dup": 12, "skipped_no_company": 38, "errors": 1}
+{"ts": "2026-12-21T23:54:23.853856+00:00", "feeds_fetched": 3, "new_items": 1, "skipped_dup": 12, "skipped_no_company": 37, "errors": 1}
